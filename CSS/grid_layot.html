@@ -1,0 +1,192 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grid_structure</title>
+    <style>
+        .grid-container {
+            display: grid;
+            grid-template-columns: auto auto auto;
+            grid-template-rows: auto auto auto auto;
+            height: 50vh;
+            /* gap: 2px; */
+        }
+
+        .header {
+            background-color: tan;
+            padding: 25px;
+            text-align: center;
+            font-size: larger;
+            border: 2px solid black;
+        }
+
+        .header {
+            display: grid;
+            grid-column-start: 1;
+            grid-column-end: span 3;
+            padding: 5px;
+        }
+
+        .search {
+            background-color: lightblue;
+            padding: 25px;
+            text-align: center;
+            font-size: larger;
+            border: 2px solid black;
+        }
+
+        .search {
+            display: grid;
+            grid-column-start: 1;
+            grid-column-end: span 2;
+            padding: 5px;
+
+        }
+
+        .left-bar {
+            background-color: rgba(0, 0, 255, 0.615);
+            padding: 25px;
+            text-align: center;
+            font-size: larger;
+            border: 2px solid black;
+        }
+
+        .left-bar {
+            display: grid;
+            grid-row-start: 3;
+            grid-row-end: span 9;
+            padding: 5px;
+        }
+
+        .right-bar {
+            background-color: lightgreen;
+            padding: 25px;
+            text-align: center;
+            font-size: larger;
+            border: 2px solid black;
+        }
+
+        .right-bar {
+            display: grid;
+            grid-row-end: span 10;
+            padding: 5px;
+        }
+
+        .middle-bar {
+            background-color: mediumturquoise;
+            padding: 25px;
+            text-align: center;
+            font-size: larger;
+            border: 2px solid black;
+        }
+
+        .middle-bar {
+            display: grid;
+            grid-row-start: 3;
+            grid-row-end: span 9;
+            
+        }
+    </style>
+
+</head>
+
+<body>
+    <div class="grid-container">
+
+        <div class="header">header</div>
+        <div class="search">search</div>
+        <div class="left-bar">left-bar</div>
+        <div class="middle-bar">middle-bar</div>
+        <div class="right-bar">right-bar</div>
+    </div>
+
+</body>
+
+</html>-->
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sample Layout 2</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+    }
+
+    h2 {
+      margin: 10px;
+    }
+
+    .container {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr 1fr;
+      grid-template-rows: auto auto auto auto;
+      gap: 5px;
+    }
+
+    .header {
+      grid-column: 1 / 5;
+      background: #f5e6d3;
+      padding: 20px;
+    }
+
+    .box1 {
+      grid-column: 1;
+      background: cyan;
+      padding: 20px;
+    }
+
+    .box2 {
+      grid-column: 2;
+      background: cyan;
+      padding: 20px;
+    }
+
+    .box3 {
+      grid-column: 3;
+      background: cyan;
+      padding: 20px;
+    }
+
+    .sidebar {
+      grid-column: 4;
+      grid-row: 2 / 4;
+      background: lime;
+      padding: 20px;
+    }
+
+    .main {
+      grid-column: 1 / 4;
+      grid-row: 3;
+      background: yellow;
+      padding: 40px;
+    }
+
+    .footer {
+      grid-column: 1 / 5;
+      background: blue;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+  </style>
+</head>
+<body>
+  <h2>Sample Layout 2</h2>
+  <div class="container">
+    <div class="header">HEADER</div>
+    <div class="box1">SMALL BOX 1</div>
+    <div class="box2">SMALL BOX 2</div>
+    <div class="box3">SMALL BOX 3</div>
+    <div class="sidebar">SIDE BAR</div>
+    <div class="main">MAIN CONTENT</div>
+    <div class="footer">FOOTER</div>
+  </div>
+</body>
+</html>

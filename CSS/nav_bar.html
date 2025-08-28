@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .navbar{
+            background-color: black;
+            display: flex;
+            justify-content: space-between ;
+        }
+        .navbar li{
+            font-size: larger;
+            color: aliceblue;
+            list-style: none;
+            float: left;
+            padding: 25px;
+            margin: 0px;
+        }
+        .navbar ul{
+            padding: 0%;
+            margin: 0px;
+            display: flex;
+        }
+        .navbar li:hover{
+            background-color: goldenrod;
+        }
+        .form-container{
+            display: none;
+        }
+
+    </style>
+</head>
+<body>
+    <div class="navbar">
+        <ul>
+            <li>Home</li>
+            <li>Products</li>
+            <li>Contact us</li>
+        </ul>
+        <ul>
+            <li onclick="showform('signupForm')">Signup</li>
+            <li onclick="showform('loginForm')">Login</li>
+        </ul>
+    </div>
+<center>
+    <div id="signupForm" class="form-container">
+        <h2>Signup Form</h2>
+        <input type="text" placeholder="Enter user name">
+        <input type="email" placeholder="Enter Email">
+        <input type="password" placeholder="Enter your password">
+        <button>signup</button>
+    </div>
+    <di id="loginForm" class="form-container">
+        <h2>Signup Form</h2>                        
+        <input type="text" placeholder="Enter user name">
+        <input type="password" placeholder="Enter your password">
+        <button>Login</button>
+        
+    </div>
+</center>
+    <script>
+        function showform(formId){
+            document.querySelectorAll('.form-container').forEach(
+                form => { form.style.display = 'none' }
+            );
+            document.getElementById(formId).style.display = 'block';
+        }
+    </script>
+</body>
+</html>
